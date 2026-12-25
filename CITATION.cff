@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this preprint, exact Bloch code, or datasets, please cite it as below."
+title: "Three-State Chiral Quantum Walks with Uniform Plaquette Flux on the (2+1)D Directed Cubic Lattice"
+authors:
+  - family-names: "Costumero Burgos"
+    given-names: "José Luis"
+    orcid: "https://orcid.org/0009-0009-6913-6954"
+date-released: "2026-12-25"
+version: "1.0.0"
+repository-code: "https://github.com/jlcostumero/Octet-Quantum-Walk"
+license: "CC-BY-4.0"
+keywords:
+  - "discrete-time quantum walks"
+  - "synthetic magnetic flux"
+  - "Hofstadter spectrum"
+  - "magnetic translation symmetry"
+  - "Bloch weak limit"
+  - "mathematical physics"

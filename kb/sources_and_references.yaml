@@ -1,0 +1,100 @@
+# OP-2026-06 — SSOT bibliográfico verificado (T-010, vía VPN 127.0.0.1:8888)
+# Cada DOI comprobado en vivo contra CrossRef/Zenodo (cero citas fantasma).
+study_id: "OP-2026-06"
+references:
+  - key: aharonov1993
+    authors: "Aharonov, Y.; Davidovich, L.; Zagury, N."
+    title: "Quantum random walks"
+    year: 1993
+    doi: "10.1103/PhysRevA.48.1687"
+    venue: "Physical Review A 48, 1687-1690"
+  - key: mackay2002
+    authors: "Mackay, T. D.; Bartlett, S. D.; Stephenson, L. T.; Sanders, B. C."
+    title: "Quantum walks in higher dimensions"
+    year: 2002
+    doi: "10.1088/0305-4470/35/12/304"
+    venue: "Journal of Physics A: Mathematical and General 35, 2745-2753"
+  - key: konno2002
+    authors: "Konno, Norio"
+    title: "Quantum Random Walks in One Dimension"
+    year: 2002
+    doi: "10.1023/A:1023413713008"
+    venue: "Quantum Information Processing 1, 345-354"
+  - key: grimmett2004
+    authors: "Grimmett, Geoffrey; Janson, Svante; Scudo, Petra F."
+    title: "Weak limits for quantum random walks"
+    year: 2004
+    doi: "10.1103/PhysRevE.69.026119"
+    venue: "Physical Review E 69, 026119"
+  - key: inui2004
+    authors: "Inui, Norio; Konishi, Yoshinao; Konno, Norio"
+    title: "Localization of two-dimensional quantum walks"
+    year: 2004
+    doi: "10.1103/PhysRevA.69.052323"
+    venue: "Physical Review A 69, 052323"
+  - key: watabe2008
+    authors: "Watabe, Kyohei; Kobayashi, Naoki; Katori, Makoto; Konno, Norio"
+    title: "Limit distributions of two-dimensional quantum walks"
+    year: 2008
+    doi: "10.1103/PhysRevA.77.062331"
+    venue: "Physical Review A 77, 062331"
+  - key: kollar2010
+    authors: "Kollár, B.; Štefaňák, M.; Kiss, T.; Jex, I."
+    title: "Recurrences in three-state quantum walks on a plane"
+    year: 2010
+    doi: "10.1103/PhysRevA.82.012303"
+    venue: "Physical Review A 82, 012303"
+  - key: kitagawa2010
+    authors: "Kitagawa, Takuya; Rudner, Mark S.; Berg, Erez; Demler, Eugene"
+    title: "Exploring topological phases with quantum walks"
+    year: 2010
+    doi: "10.1103/PhysRevA.82.033429"
+    venue: "Physical Review A 82, 033429"
+  - key: hofstadter1976
+    authors: "Hofstadter, Douglas R."
+    title: "Energy levels and wave functions of Bloch electrons in rational and irrational magnetic fields"
+    year: 1976
+    doi: "10.1103/PhysRevB.14.2239"
+    venue: "Physical Review B 14, 2239-2249"
+  - key: vidal1998
+    authors: "Vidal, Julien; Mosseri, Rémy; Douçot, Benoit"
+    title: "Aharonov-Bohm Cages in Two-Dimensional Structures"
+    year: 1998
+    doi: "10.1103/PhysRevLett.81.5888"
+    venue: "Physical Review Letters 81, 5888-5891"
+  - key: cedzich2013
+    authors: "Cedzich, C.; Rybár, T.; Werner, A. H.; Alberti, A.; Genske, M.; Werner, R. F."
+    title: "Propagation of Quantum Walks in Electric Fields"
+    year: 2013
+    doi: "10.1103/PhysRevLett.111.160601"
+    venue: "Physical Review Letters 111, 160601"
+  - key: yalcinkaya2015
+    authors: "Yalçınkaya, İ.; Gedik, Z."
+    title: "Two-dimensional quantum walk under artificial magnetic field"
+    year: 2015
+    doi: "10.1103/PhysRevA.92.042324"
+    venue: "Physical Review A 92, 042324"
+  - key: arnault2016
+    authors: "Arnault, Pablo; Debbasch, Fabrice"
+    title: "Quantum walks and discrete gauge theories"
+    year: 2016
+    doi: "10.1103/PhysRevA.93.052301"
+    venue: "Physical Review A 93, 052301"
+  - key: cedzich2019
+    authors: "Cedzich, C.; Geib, T.; Werner, A. H.; Werner, R. F."
+    title: "Quantum walks in external gauge fields"
+    year: 2019
+    doi: "10.1063/1.5054894"
+    venue: "Journal of Mathematical Physics 60, 012107"
+  - key: costumero2026_op01
+    authors: "Costumero Burgos, José Luis"
+    title: "Critical Phase Transition, Franel Asymptotics, and Exact Lucas Modular Fractals of a Deformed 3D Pascal Pyramid"
+    year: 2026
+    doi: "10.5281/zenodo.25465861"
+    venue: "Zenodo (OP-2026-01)"
+  - key: costumero2026_op03
+    authors: "Costumero Burgos, José Luis"
+    title: "Exceptional Points in the (2+1)D Transfer Operator of the Deformed Octet-Truss Recurrence"
+    year: 2026
+    doi: "10.5281/zenodo.25595735"
+    venue: "Zenodo (OP-2026-03)"

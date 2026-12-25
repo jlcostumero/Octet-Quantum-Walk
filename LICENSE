@@ -1,0 +1,10 @@
+Multi-License Notice — jlcostumero/Octet-Quantum-Walk (Release v1.0.0)
+
+1. Manuscript, Figures, and Datasets (`publication/`, `data/`, `kb/`):
+   Licensed under Creative Commons Attribution 4.0 International (CC-BY-4.0).
+   Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+2. Source Code and Verification Tests (`scripts/`, `tests/`):
+   Licensed under the MIT License.
+
+Copyright (c) 2026 José Luis Costumero Burgos (ORCID: 0009-0009-6913-6954)

@@ -1,0 +1,35 @@
+# OP-2026-06 — Parametric Specification (T-010)
+study_id: "OP-2026-06"
+coins:
+  - name: "grover"
+    symbol: "C_G"
+    description: "3x3 real symmetric Grover coin"
+  - name: "fourier"
+    symbol: "C_F"
+    description: "3x3 unbiased Discrete Fourier Transform coin"
+
+initial_states:
+  - name: "sym"
+    description: "Symmetric state (1, 1, 1)^T / sqrt(3)"
+  - name: "chiral"
+    description: "Chiral state (1, omega, omega^2)^T / sqrt(3)"
+  - name: "loc0"
+    description: "Localized coin state (1, 0, 0)^T"
+
+sweep_parameters:
+  n_phi_sweep: 65
+  t_sweep: 80
+  t_critical: 120
+  t_convergence_check: 160
+  preregistered_rational_fluxes_pi:
+    - [0, 1]
+    - [1, 3]
+    - [1, 2]
+    - [2, 3]
+    - [1, 1]
+    - [4, 3]
+    - [3, 2]
+  hofstadter_q_max: 24
+  bloch_nk_butterfly: 48
+  bloch_nk_integrals: 96
+  flatband_check_q: [1, 2, 3, 4, 6]

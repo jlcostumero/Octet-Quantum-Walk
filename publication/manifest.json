@@ -1,0 +1,175 @@
+{
+  "study_id": "OP-2026-06",
+  "generated_utc": "2026-12-25T16:46:03.203135+00:00",
+  "independent_recalc_t80": [
+    {
+      "coin": "grover",
+      "flux": "0",
+      "independent_t80": 0.0373033571142492,
+      "t020_t80": 0.037303357114249036,
+      "abs_diff": 1.6653345369377348e-16
+    },
+    {
+      "coin": "grover",
+      "flux": "pi",
+      "independent_t80": 0.006055791446720194,
+      "t020_t80": 0.006055791446720213,
+      "abs_diff": 1.9081958235744878e-17
+    },
+    {
+      "coin": "fourier",
+      "flux": "0",
+      "independent_t80": 0.16023834988797708,
+      "t020_t80": 0.16023834988797753,
+      "abs_diff": 4.440892098500626e-16
+    },
+    {
+      "coin": "fourier",
+      "flux": "pi/3",
+      "independent_t80": 0.016649871160140658,
+      "t020_t80": 0.016649871160140658,
+      "abs_diff": 0.0
+    },
+    {
+      "coin": "fourier",
+      "flux": "pi",
+      "independent_t80": 0.05143959769727068,
+      "t020_t80": 0.05143959769727073,
+      "abs_diff": 4.85722573273506e-17
+    }
+  ],
+  "citations_verified": true,
+  "macros_count": 97,
+  "max_norm_error": 1.8207657603852567e-14,
+  "files_count": 32,
+  "files": {
+    "STUDY.md": {
+      "sha256": "a445d5e75bd6a980cb194a65880265ef63fb178f6c98ed926e96b179074d2e36",
+      "bytes": 4385
+    },
+    "docs/T-000_prerregistro.md": {
+      "sha256": "2e41377ffbca9b49761369edb66b68dcb276ef737cef247cff8bcb8728f86820",
+      "bytes": 10874
+    },
+    "config/variants.yaml": {
+      "sha256": "2611aaf984287673d67ca793a7f0baaac84456adcaa4b4e8b14e7c2d8508ceb6",
+      "bytes": 843
+    },
+    "kb/sources_and_references.yaml": {
+      "sha256": "03a06d6bbbf079455fb45eba718a3efe05b62901b607081fd597acdabbb68d23",
+      "bytes": 4135
+    },
+    "scripts/audit_t030.py": {
+      "sha256": "789d0ccad7da8ae3d2ffcb1a411890debb0af451f200ead138db5bba50793a7f",
+      "bytes": 7183
+    },
+    "scripts/compute_fig2_exponential_anisotropy.py": {
+      "sha256": "4e0fc633dfcc65e3a57510efffe0755ec6b9bf336dd4bc0871f42d27f30b130e",
+      "bytes": 10489
+    },
+    "scripts/localization_metrics.py": {
+      "sha256": "80c552c3046cef5a3629440caf253988e199f92cf60b9a2eca4afe4d9560676b",
+      "bytes": 1900
+    },
+    "scripts/make_figures.py": {
+      "sha256": "00e86790012f9ba7723eacf046c157c5cd17df2b4dfd8d27f6fbabb663bc9d39",
+      "bytes": 9547
+    },
+    "scripts/pilot_t015.py": {
+      "sha256": "05f5e48e13dbc49c2211322bfa91440384d9f65173bb7fac46decdb631375f18",
+      "bytes": 5584
+    },
+    "scripts/quantum_engine.py": {
+      "sha256": "39bab06868346be12d34d03cbf4a804ac3c33088b11566d0c6c6a401318c8519",
+      "bytes": 14050
+    },
+    "scripts/refine_q9_q11_fig2.py": {
+      "sha256": "32d85e83509b481a31b8983e59f6604eef2e952b720ad630349ae34377541368",
+      "bytes": 9743
+    },
+    "scripts/run_t020_full.py": {
+      "sha256": "70fbbe158f256aab5933fd2f19e72bd095a75fe43d3da197610a0f4ed8058bf2",
+      "bytes": 18136
+    },
+    "scripts/update_rev1_metrics_and_fig2.py": {
+      "sha256": "b4a2361093b47c695344c7c62db6b9679db0a42f703ecc937775cab332bef935",
+      "bytes": 11305
+    },
+    "tests/test_invariants.py": {
+      "sha256": "003c2b6a307b13bbbef86b5bb7150b65e6644c71cbca92a5b9574683a5c1674f",
+      "bytes": 6688
+    },
+    "salidas/pilot_t015_summary.json": {
+      "sha256": "74071711fb4bacece414a96c458fc7d5ce1241b5e2cca84866417bf4309feafc",
+      "bytes": 10364
+    },
+    "salidas/rev1_anisotropy_unpol.json": {
+      "sha256": "1fd00b588d2b2f89df042f74e9a2383063581827626b5eeefa2b81fa64761de4",
+      "bytes": 3104
+    },
+    "salidas/rev2_anisotropy_q12.json": {
+      "sha256": "8c86bfd27ea36fd67d75278bddf27a3769ac1de04fc5c9ca76dd580db5092ae3",
+      "bytes": 10345
+    },
+    "salidas/t020_results.json": {
+      "sha256": "7a81987a3e4222b174c6741bfdb7c43f70f10a7bf8ec086a54676d4f2cf04e7c",
+      "bytes": 67806
+    },
+    "salidas/t020_full_data.npz": {
+      "sha256": "d22c21688383d61af43334574622388db0a647e2da61b68de9d3d70603203dd4",
+      "bytes": 2009161
+    },
+    "publication/paper_op2026_06.tex": {
+      "sha256": "57b307bd678714bfbd72c863e7a640ad2c69860f06a151e59dfa6915631e70ca",
+      "bytes": 41152
+    },
+    "publication/paper_op2026_06.pdf": {
+      "sha256": "28ee94eac9ee4d7e866502acec6d4993bd8f7bfa1c737c29d931091c795f2512",
+      "bytes": 2058557
+    },
+    "publication/references.bib": {
+      "sha256": "f210f351ab510895efb485b9fbc7126177c9f88e5bd667d3d186a684d12c6d4c",
+      "bytes": 4688
+    },
+    "publication/summary_metrics.json": {
+      "sha256": "e7d79e08833f4b75d0a5cbd5d091376f258b907fad7753af2ebe73f9a81dd473",
+      "bytes": 4257
+    },
+    "publication/metrics_macros.tex": {
+      "sha256": "33199936b68c9a9728c0397ec2e780566905264b8340cd9dcbdb2cdb4b395303",
+      "bytes": 5179
+    },
+    "publication/figures/fig1_baseline_caustics.pdf": {
+      "sha256": "3522743cf69ce4a23173201b7d59ccdc6a7781f7b3b9dab2b17ed4c38525f44c",
+      "bytes": 1071043
+    },
+    "publication/figures/fig2_hofstadter_butterfly.pdf": {
+      "sha256": "c3d090e3a442484358a25ceee407f80e26d8dddf1aae47eb5e05cbd690927ab7",
+      "bytes": 42183
+    },
+    "publication/figures/fig3_flux_phase_diagram.pdf": {
+      "sha256": "aa6470843d28c186a257a494bc0bcd8efd661b14b287ab383748a3e3cd0badc9",
+      "bytes": 40552
+    },
+    "publication/figures/fig4_critical_flux_regimes.pdf": {
+      "sha256": "e0b58fc96e686483ea9eed9d4e83132d56ad9cedb75889980d7e99e738d8653e",
+      "bytes": 762051
+    },
+    "publication/figures/fig1_baseline_caustics.png": {
+      "sha256": "4ab2412814a81734ebe130790ab61e6357fca0f44b4806871a12235f962bfc24",
+      "bytes": 1095056
+    },
+    "publication/figures/fig2_hofstadter_butterfly.png": {
+      "sha256": "4989f33d4142ad2fd7db8999e87432d003035916259d7a983f1922fbcddef4d5",
+      "bytes": 302291
+    },
+    "publication/figures/fig3_flux_phase_diagram.png": {
+      "sha256": "2177531216a0dbec8664c095b5cc0602e7beca1322169298e0cafd77648d58c3",
+      "bytes": 415735
+    },
+    "publication/figures/fig4_critical_flux_regimes.png": {
+      "sha256": "bfe096c7e36474516336a0ab7e815e976a9b7afd2f98d7af271cf9327094a6df",
+      "bytes": 843891
+    }
+  }
+}

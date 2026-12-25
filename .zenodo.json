@@ -1,0 +1,37 @@
+{
+  "title": "Three-State Chiral Quantum Walks with Uniform Plaquette Flux on the (2+1)D Directed Cubic Lattice",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Exact magnetic-cell reduction to U(3q) via diagonal magnetic translation M1, exact isospectral flux-reversal symmetry for symmetric coins C=C^T, 180-flux Hofstadter-DTQW quasienergy DOS (1 <= q <= 24), branch-cut-free absence of exact flat bands within q <= 24, coin-averaged weak-limit covariance tensor aligned with B_parallel = (2*Phi/3)(1,-2,1), and exact S3 isotropy restoration at Phi=pi for Grover and Fourier three-state chiral quantum walks.",
+  "creators": [
+    {
+      "name": "Costumero Burgos, José Luis",
+      "orcid": "0009-0009-6913-6954"
+    }
+  ],
+  "keywords": [
+    "Discrete-Time Quantum Walks",
+    "Synthetic Magnetic Flux",
+    "Peierls Substitution",
+    "Hofstadter Butterfly",
+    "Magnetic Translation Symmetry",
+    "Grover Coin",
+    "Fourier Coin",
+    "Mathematical Physics"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25465861",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25595735",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
